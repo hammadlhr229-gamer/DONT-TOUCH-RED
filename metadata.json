@@ -1,0 +1,6 @@
+{
+  "name": "DON'T TOUCH RED!",
+  "description": "High-speed one-tap reflex arcade game. Dodge neon red obstacles, collect electric gold coins, trigger Gold Fever bonus rounds, and climb the global & daily leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
